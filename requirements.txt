@@ -1,0 +1,3 @@
+numpy
+matplotlib
+# tkinter viene incluido con la instalacion estandar de Python (paquete python3-tk en Linux).
